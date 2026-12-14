@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="banner.png" alt="Christmas Kitten Snowball Fight Banner" width="100%">
+  <img src="banner.jpeg" alt="Christmas Kitten Snowball Fight Banner" width="100%">
 </p>
 
 # 🌺🍈 **Hi, I'm Sara — Founder of Papaya Kiwi Consulting LLC** 🥝🌸  
