@@ -1,6 +1,7 @@
 <!-- Banner -->
 <p align="center">
-  <img width="2688" height="1536" alt="image" src="https://github.com/user-attachments/assets/c4bf1cc8-f6ce-4fe0-b744-caec63289995" />
+  <img width="2688" height="1536" alt="image" src="https://github.com/user-attachments/assets/Gemini_Generated_Image_d3xoa0d3xoa0d3xo.jpeg
+" />
 
 </p>
 
